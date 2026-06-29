@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <title>VR Cooking Kitchen – Group 6</title>
+    <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+    <style>
+        body { margin: 0; overflow: hidden; }
+    </style>
+</head>
+<body>
+
+<a-scene fog="type: linear; color: #c8b89a; near: 12; far: 22">
+ 
+    <a-assets timeout="15000">
+        <img id="tex-wood" src="https://cdn.jsdelivr.net/gh/KhronosGroup/glTF-Sample-Models@main/2.0/Box/glTF/CesiumLogoFlat.png" crossorigin="anonymous">
+    </a-assets>
+ 
+    <a-light type="ambient" color="#d4c4a8" intensity="0.55"></a-light>
+    <a-light type="point" color="#fff5e0" intensity="1.4" position="0 4.0 -2" distance="12" decay="1.5"></a-light>
+    <a-light type="point" color="#ffe8b0" intensity="0.9" position="-3 3.2 -5.5" distance="7" decay="1.5"></a-light>
+    <a-light type="point" color="#ffe8b0" intensity="0.7" position="4 3.0 -4" distance="7" decay="1.5"></a-light>
+    <a-light type="point" color="#ff7700" intensity="0.5" position="-5.8 1.5 -6" distance="3" decay="2"></a-light>
+    <a-light type="directional" color="#fff8e8" intensity="0.8" position="6 4 2"></a-light>
+ 
+    <a-sky color="#8ab4d4"></a-sky>
+ 
+    <a-plane position="0 0 -3" rotation="-90 0 0" width="16" height="16" color="#c8b898" roughness="0.9"></a-plane>
+    <a-plane position="0 0.002 -3" rotation="-90 0 0" width="16" height="16" color="#b0a080" roughness="1" opacity="0.3" transparent="true"></a-plane>
+ 
+    <a-plane position="0 4.6 -3" rotation="90 0 0" width="16" height="16" color="#f0ece4"></a-plane>
+ 
+    <a-plane position="0 2.3 -8" rotation="0 0 0" width="16" height="4.6" color="#e8dece"></a-plane>
+    <a-plane position="-8 2.3 -3" rotation="0 90 0" width="16" height="4.6" color="#e0d6c4"></a-plane>
+    <a-plane position="8 2.3 -3" rotation="0 -90 0" width="16" height="4.6" color="#e0d6c4"></a-plane>
+    <a-plane position="0 2.3 10" rotation="0 180 0" width="16" height="4.6" color="#e8dece"></a-plane>
+ 
+    <a-plane position="0 0.65 -7.97" rotation="0 0 0" width="16" height="1.3" color="#c8b898"></a-plane>
+    <a-plane position="-7.97 0.65 -3" rotation="0 90 0" width="16" height="1.3" color="#c0b090"></a-plane>
+    <a-plane position="7.97 0.65 -3" rotation="0 -90 0" width="16" height="1.3" color="#c0b090"></a-plane>
+    
+    <a-box position="0 1.32 -7.95" width="16" height="0.06" depth="0.06" color="#a89070"></a-box>
+    <a-box position="-7.95 1.32 -3" width="0.06" height="0.06" depth="16" color="#a89070"></a-box>
+    <a-box position="7.95 1.32 -3" width="0.06" height="0.06" depth="16" color="#a89070"></a-box>
+    
+    <a-box position="0 0.06 -7.95" width="16" height="0.12" depth="0.08" color="#9a8870"></a-box>
+    <a-box position="-7.95 0.06 -3" width="0.08" height="0.12" depth="16" color="#9a8870"></a-box>
+    <a-box position="7.95 0.06 -3" width="0.08" height="0.12" depth="16" color="#9a8870"></a-box>
+ 
+    <a-box position="7.94 2.6 0" width="0.14" height="2.0" depth="2.8" color="#d8cfc0"></a-box>
+    <a-plane position="7.88 2.6 0" rotation="0 -90 0" width="2.8" height="2.0" color="#b8d8f0" opacity="0.38" transparent="true"></a-plane>
+    <a-box position="7.89 2.6 0" width="0.05" height="2.0" depth="0.05" color="#d0c8b8"></a-box>
+    <a-box position="7.89 2.6 0" width="0.05" height="0.05" depth="2.8" color="#d0c8b8"></a-box>
+ 
+    <a-box position="-2.5 0.52 -7.4" width="7.0" height="1.04" depth="1.1" color="#7a5230"></a-box>
+    <a-box position="-2.5 1.08 -7.4" width="7.1" height="0.1" depth="1.2" color="#d4c8b4"></a-box>
+    <a-box position="-5.2 0.52 -6.83" width="1.7" height="0.88" depth="0.05" color="#6a4422"></a-box>
+    <a-box position="-3.3 0.52 -6.83" width="1.7" height="0.88" depth="0.05" color="#6a4422"></a-box>
+    <a-box position="-1.4 0.52 -6.83" width="1.7" height="0.88" depth="0.05" color="#6a4422"></a-box>
+    <a-box position="0.5 0.52 -6.83" width="1.7" height="0.88" depth="0.05" color="#6a4422"></a-box>
+    
+    <a-cylinder position="-5.2 0.52 -6.80" radius="0.022" height="0.24" rotation="0 0 90" color="#c8a860"></a-cylinder>
+    <a-cylinder position="-3.3 0.52 -6.80" radius="0.022" height="0.24" rotation="0 0 90" color="#c8a860"></a-cylinder>
+    <a-cylinder position="-1.4 0.52 -6.80" radius="0.022" height="0.24" rotation="0 0 90" color="#c8a860"></a-cylinder>
+    <a-cylinder position="0.5 0.52 -6.80" radius="0.022" height="0.24" rotation="0 0 90" color="#c8a860"></a-cylinder>
+ 
+    <a-box position="-2.8 3.4 -7.65" width="6.5" height="1.2" depth="0.6" color="#7a5230"></a-box>
+    <a-box position="-4.5 3.4 -7.33" width="2.2" height="1.05" depth="0.05" color="#5a3818"></a-box>
+    <a-box position="-2.2 3.4 -7.33" width="2.2" height="1.05" depth="0.05" color="#5a3818"></a-box>
+    <a-box position="0.1 3.4 -7.33" width="2.2" height="1.05" depth="0.05" color="#5a3818"></a-box>
+ 
+    <a-box position="-6.5 0.56 -7.4" width="1.3" height="1.12" depth="1.1" color="#9a9898"></a-box>
+    <a-box position="-6.5 1.14 -7.4" width="1.3" height="0.05" depth="1.1" color="#333333"></a-box>
+    
+    <a-torus position="-6.75 1.17 -7.1" radius="0.17" radius-tubular="0.025" rotation="-90 0 0" color="#222222"></a-torus>
+    <a-circle position="-6.75 1.17 -7.1" radius="0.14" rotation="-90 0 0" color="#1a1a1a"></a-circle>
+    <a-torus position="-6.2 1.17 -7.1" radius="0.17" radius-tubular="0.025" rotation="-90 0 0" color="#222222"></a-torus>
+    <a-circle position="-6.2 1.17 -7.1" radius="0.14" rotation="-90 0 0" color="#1a1a1a"></a-circle>
+    <a-torus position="-6.75 1.17 -7.7" radius="0.15" radius-tubular="0.022" rotation="-90 0 0" color="#222222"></a-torus>
+    <a-circle position="-6.75 1.17 -7.7" radius="0.12" rotation="-90 0 0" color="#1a1a1a"></a-circle>
+    <a-torus position="-6.2 1.17 -7.7" radius="0.15" radius-tubular="0.022" rotation="-90 0 0" color="#222222"></a-torus>
+    <a-circle position="-6.2 1.17 -7.7" radius="0.12" rotation="-90 0 0" color="#1a1a1a"></a-circle>
+ 
+    <a-cylinder position="-6.75 1.42 -7.1" radius="0.16" height="0.28" color="#606060"
+                animation__bob="property: position; from: -6.75 1.42 -7.1; to: -6.75 1.45 -7.1; dir: alternate; loop: true; dur: 900; easing: easeInOutQuad"
+                animation__spin="property: rotation; to: 0 360 0; loop: true; dur: 1800; easing: linear; startEvents: click"
+                animation__hover="property: color; to: #807870; dur: 300; startEvents: mouseenter"
+                animation__leave="property: color; to: #606060; dur: 300; startEvents: mouseleave">
+    </a-cylinder>
+    <a-cylinder position="-6.75 1.59 -7.1" radius="0.17" height="0.05" color="#808080"></a-cylinder>
+    <a-cylinder position="-6.75 1.64 -7.1" radius="0.04" height="0.07" color="#555"></a-cylinder>
+    <a-cylinder position="-6.44 1.46 -7.1" radius="0.018" height="0.36" rotation="0 0 75" color="#444"></a-cylinder>
+ 
+    <a-sphere position="-6.75 1.82 -7.1" radius="0.055" color="#cccccc" opacity="0.55" transparent="true"
+              animation__rise="property: position; from: -6.75 1.82 -7.1; to: -6.9 2.55 -7.0; loop: true; dur: 1800; easing: linear"
+              animation__fade="property: opacity; from: 0.55; to: 0; loop: true; dur: 1800; easing: linear"
+              animation__grow="property: scale; from: 1 1 1; to: 2.5 2.5 2.5; loop: true; dur: 1800; easing: linear">
+    </a-sphere>
+    <a-sphere position="-6.65 1.88 -7.05" radius="0.04" color="#dddddd" opacity="0.4" transparent="true"
+              animation__rise="property: position; from: -6.65 1.88 -7.05; to: -6.5 2.65 -6.95; loop: true; dur: 2200; easing: linear"
+              animation__fade="property: opacity; from: 0.4; to: 0; loop: true; dur: 2200; easing: linear"
+              animation__grow="property: scale; from: 1 1 1; to: 2.2 2.2 2.2; loop: true; dur: 2200; easing: linear">
+    </a-sphere>
+ 
+    <a-box position="-6.5 0.34 -6.83" width="1.1" height="0.56" depth="0.05" color="#888888"></a-box>
+    <a-plane position="-6.5 0.38 -6.80" rotation="0 0 0" width="0.6" height="0.28" color="#222222" opacity="0.7" transparent="true"></a-plane>
+    <a-cylinder position="-6.5 0.58 -6.79" radius="0.018" height="0.9" rotation="0 0 90" color="#bbbbbb"></a-cylinder>
+    <a-box position="-6.5 2.6 -7.55" width="1.6" height="0.8" depth="0.7" color="#aaaaaa"></a-box>
+    <a-cylinder position="-6.5 3.05 -7.55" radius="0.12" height="1.0" color="#999"></a-cylinder>
+ 
+    <a-box position="1.8 0.52 -7.4" width="2.4" height="1.04" depth="1.1" color="#7a5230"></a-box>
+    <a-box position="1.8 1.08 -7.4" width="2.5" height="0.1" depth="1.2" color="#d4c8b4"></a-box>
+    <a-box position="1.8 1.10 -7.42" width="1.14" height="0.04" depth="0.86" color="#b8bab8"></a-box>
+    <a-box position="1.8 0.96 -7.42" width="1.0" height="0.30" depth="0.72" color="#888e88"></a-box>
+    <a-plane position="1.8 0.81 -7.42" rotation="-90 0 0" width="0.96" height="0.68" color="#7a807a"></a-plane>
+    <a-circle position="1.8 0.815 -7.52" radius="0.055" rotation="-90 0 0" color="#444"></a-circle>
+    
+    <a-cylinder position="1.8 1.115 -7.12" radius="0.055" height="0.03" color="#c8cac8"></a-cylinder>
+    <a-cylinder position="1.8 1.44 -7.12" radius="0.022" height="0.66" color="#d0d2d0"></a-cylinder>
+    <a-torus position="1.8 1.78 -7.22" radius="0.10" radius-tubular="0.022" rotation="90 0 0" color="#d0d2d0" arc="90"></a-torus>
+    <a-cylinder position="1.8 1.78 -7.32" radius="0.022" height="0.22" rotation="90 0 0" color="#d0d2d0"></a-cylinder>
+    <a-cylinder position="1.8 1.65 -7.43" radius="0.018" height="0.28" color="#c0c2c0"></a-cylinder>
+    
+    <a-box position="1.0 1.15 -7.16" width="0.18" height="0.06" depth="0.12" color="#44bb44"></a-box>
+    <a-box position="1.0 1.18 -7.16" width="0.17" height="0.03" depth="0.11" color="#ffee88"></a-box>
+ 
+    <a-box position="7.6 1.65 -7.0" width="1.3" height="3.3" depth="1.2" color="#d8d4cc"></a-box>
+    <a-box position="7.6 2.55 -6.38" width="1.26" height="1.9" depth="0.03" color="#ccc8c0"></a-box>
+    <a-box position="7.6 0.72 -6.38" width="1.26" height="1.3" depth="0.03" color="#ccc8c0"></a-box>
+    <a-cylinder position="7.18 2.6 -6.38" radius="0.022" height="0.55" color="#a0a0a0"></a-cylinder>
+ 
+    <a-box position="0 0.52 -2.5" width="3.2" height="1.04" depth="1.6" color="#5a3818"></a-box>
+    
+    <a-box id="island-counter" position="0 1.1 -2.5" width="3.3" height="0.12" depth="1.7" color="#ccc4b0"
+                animation__show="property: scale; to: 1 1 1; dur: 200; startEvents: click; target: #recipe-pasta">
+    </a-box>
+ 
+    <a-entity id="recipe-pasta" position="0 1.8 -2.4" scale="0 0 0"
+              animation__close="property: scale; to: 0 0 0; dur: 200; startEvents: click; target: #pasta-close-btn">
+        <a-box width="2.4" height="1.2" depth="0.05" color="#28190a"></a-box>
+        <a-text value="Pasta Carbonara\n1. Boil spaghetti al dente.\n2. Fry guanciale until crisp.\n3. Whisk yolks with pecorino.\n4. Toss together off-heat." 
+                position="0 0 0.03" align="center" color="#f5ead8" width="2.2" font="dejavu"></a-text>
+        <a-box id="pasta-close-btn" position="0 -0.5 0.04" width="0.4" height="0.15" depth="0.02" color="#c0740a"></a-box>
+        <a-text value="CLOSE" position="0 -0.5 0.06" align="center" color="#fff" width="1.5" font="dejavu"></a-text>
+    </a-entity>
+ 
+    <a-box position="1.1 1.18 -2.5" width="0.85" height="0.055" depth="0.58" color="#b07840"></a-box>
+    <a-box position="1.15 1.215 -2.55" width="0.62" height="0.014" depth="0.055" color="#d8d8d8"
+           animation__cut="property: rotation; from: 0 3 0; to: 0 -3 0; dir: alternate; loop: true; dur: 3500; easing: easeInOutSine"></a-box>
+    <a-box position="0.78 1.215 -2.55" width="0.18" height="0.025" depth="0.07" color="#5a2e10"></a-box>
+ 
+    <a-cylinder position="-0.8 1.17 -2.5" radius="0.24" height="0.1" color="#a85c20"></a-cylinder>
+    <a-sphere position="-0.82 1.32 -2.58" radius="0.11" color="#dd2200"></a-sphere>
+    <a-sphere position="-0.68 1.30 -2.44" radius="0.10" color="#ee7700"></a-sphere>
+ 
+    <a-cylinder position="-0.9 0.58 -1.0" radius="0.26" height="0.07" color="#6a3a14"></a-cylinder>
+    <a-cylinder position="-0.9 0.28 -1.0" radius="0.045" height="0.56" color="#4a2810"></a-cylinder>
+    <a-cylinder position="1.1 0.58 -1.0" radius="0.26" height="0.07" color="#6a3a14"></a-cylinder>
+    <a-cylinder position="1.1 0.28 -1.0" radius="0.045" height="0.56" color="#4a2810"></a-cylinder>
+ 
+    <a-cylinder position="0 4.35 -2.5" radius="0.028" height="3.8" rotation="0 0 90" color="#666"></a-cylinder>
+    <a-cylinder position="-1.4 3.82 -2.5" radius="0.014" height="0.65" color="#777"></a-cylinder>
+    <a-cylinder position="1.4 3.82 -2.5" radius="0.014" height="0.65" color="#777"></a-cylinder>
+    <a-cylinder position="0 3.52 -2.5" radius="0.022" height="3.2" rotation="0 0 90" color="#666"></a-cylinder>
+ 
+    <a-box position="4.5 2.9 -7.94" width="0.12" height="1.9" depth="2.8" color="#7a4a1a"></a-box>
+    <a-box id="chalkboard" position="4.5 2.9 -7.88" width="0.08" height="1.7" depth="2.6" color="#253d25"
+           animation__pulse="property: scale; from: 1 1 1; to: 1 1.012 1.012; dir: alternate; loop: true; dur: 3000; easing: easeInOutSine"
+           animation__show="property: scale; to: 1 1 1; dur: 200; startEvents: click; target: #recipe-soup">
+    </a-box>
+    <a-text value="RECIPES\nClick to view!" position="4.42 3.2 -7.87" rotation="0 90 0" align="center" color="#f5f0d0" width="3.5" font="dejavu"></a-text>
+ 
+    <a-entity id="recipe-soup" position="3.5 2.5 -5" scale="0 0 0"
+              animation__close="property: scale; to: 0 0 0; dur: 200; startEvents: click; target: #soup-close-btn">
+        <a-box width="2.4" height="1.2" depth="0.05" color="#1a2e1a"></a-box>
+        <a-text value="Tomato Basil Soup\n1. Saute onion & garlic.\n2. Add chopped tomatoes.\n3. Pour vegetable stock.\n4. Simmer, blend, add basil." 
+                position="0 0 0.03" align="center" color="#f5f0d0" width="2.2" font="dejavu"></a-text>
+        <a-box id="soup-close-btn" position="0 -0.5 0.04" width="0.4" height="0.15" depth="0.02" color="#225522"></a-box>
+        <a-text value="CLOSE" position="0 -0.5 0.06" align="center" color="#fff" width="1.5" font="dejavu"></a-text>
+    </a-entity>
+ 
+    <a-cylinder position="0 4.35 -2.5" radius="0.02" height="0.6" color="#333"></a-cylinder>
+    <a-cone position="0 3.96 -2.5" radius-bottom="0.48" radius-top="0.05" height="0.42" color="#c8a840"
+            animation__glow="property: color; from: #c8a840; to: #f0d060; dir: alternate; loop: true; dur: 5000; easing: easeInOutSine"></a-cone>
+    <a-sphere position="0 4.0 -2.5" radius="0.06" color="#fffacc" opacity="0.9" transparent="true"></a-sphere>
+ 
+    <a-circle position="-7.88 3.1 -1" radius="0.42" rotation="0 90 0" color="#f0e8d4"></a-circle>
+    <a-torus position="-7.86 3.1 -1" radius="0.42" radius-tubular="0.028" rotation="0 90 0" color="#5a3010"></a-torus>
+    <a-box position="-7.84 3.22 -1" width="0.022" height="0.24" depth="0.018" color="#222" rotation="0 90 0"
+           animation__hour="property: rotation; from: 0 90 0; to: 360 90 0; loop: true; dur: 43200000; easing: linear"></a-box>
+    <a-box position="-7.84 3.24 -1" width="0.016" height="0.33" depth="0.016" color="#444" rotation="0 90 0"
+           animation__minute="property: rotation; from: 0 90 0; to: 360 90 0; loop: true; dur: 3600000; easing: linear"></a-box>
+    <a-sphere position="-7.83 3.1 -1" radius="0.025" color="#8B0000"></a-sphere>
+ 
+    <a-box position="0.8 1.48 -7.4" width="1.0" height="0.60" depth="0.58" color="#c8c4c0"></a-box>
+    <a-plane position="0.66 1.48 -7.10" rotation="0 0 0" width="0.65" height="0.50" color="#1a2030" opacity="0.85" transparent="true"></a-plane>
+    <a-cylinder position="0.35 1.48 -7.08" radius="0.016" height="0.42" rotation="0 0 90" color="#999"></a-cylinder>
+ 
+    <a-box position="-1.5 1.38 -7.38" width="0.85" height="0.52" depth="0.22" color="#8a5a28"></a-box>
+    <a-cylinder position="-1.7 1.5 -7.35" radius="0.065" height="0.22" color="#cc3300" opacity="0.85" transparent="true"></a-cylinder>
+    <a-cylinder position="-1.5 1.5 -7.35" radius="0.065" height="0.22" color="#228844" opacity="0.85" transparent="true"></a-cylinder>
+    <a-cylinder position="-1.3 1.5 -7.35" radius="0.065" height="0.22" color="#ddaa00" opacity="0.85" transparent="true"></a-cylinder>
+ 
+    <a-entity id="player" position="0 1.6 3.5" wasd-controls="acceleration: 22; fly: false">
+        <a-camera look-controls="pointerLockEnabled: false">
+            <a-cursor color="#ff8800" fuse="false" raycaster="objects: #island-counter, #pasta-close-btn, #chalkboard, #soup-close-btn, a-cylinder"
+                      animation__click="property: scale; startEvents: click; from: 0.6 0.6 1; to: 1 1 1; dur: 180"
+                      animation__hover="property: color; startEvents: mouseenter; from: #ff8800; to: #ffee00; dur: 120"
+                      animation__out="property: color; startEvents: mouseleave; from: #ffee00; to: #ff8800; dur: 120">
+            </a-cursor>
+        </a-camera>
+    </a-entity>
+ 
+</a-scene>
+</body>
+</html>
